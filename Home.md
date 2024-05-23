@@ -1,12 +1,30 @@
-## Meyer Family Remote Repository # 
+## Meyer Remote Repository # 
 
-Supported Linux distro's:
+supported linux distro's:
+
+Linux Mint 21.3 "Virginia" cinnamon
+
+https://www.linuxmint.com/edition.php?id=311
+
+Debian 12.5 Basic
 
 https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-12.5.0-amd64-netinst.iso
 
+other apps
+
+https://surfshark.com/
+
+https://rufus.ie/en/
+
+[clean_sys.txt]
+
+(https://github.com/sjmeyerx/remote/files/15414840/clean_sys.txt)
 
 
-remote resource files:
+
+
+
+remote resource files (testing):
 
 [py.txt]
 
