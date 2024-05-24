@@ -20,6 +20,12 @@ https://rufus.ie/en/
 
 (https://github.com/sjmeyerx/remote/files/15414840/clean_sys.txt)
 
+drag and drop coding enviroment for kids
+
+https://scratch.mit.edu/
+
+
+
 
 
 
