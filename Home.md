@@ -1,6 +1,12 @@
 ## Meyer Remote Repository # 
 
-supported linux distro's:
+
+[Download LibreOffice Windows 64 bit]
+
+(https://www.libreoffice.org/download/download-libreoffice/?type=win-x86_64&version=24.2.3&lang=en-US)
+
+
+Supported linux distro's:
 
 Linux Mint 21.3 "Virginia" cinnamon
 
